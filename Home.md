@@ -13,7 +13,7 @@ apt-get install unzip curl apache2 tomcat7 git
 mkdir -p /etc/fuseki/configuration
 chown -R tomcat7:tomcat7 /etc/fuseki
 
-create /etc/fuseki/config.ttl
+create /etc/fuseki/config.ttl with owner tomcat7
 
 download jena tarball, unzip fuseki.war and copy to /var/lib/tomcat7/webapps
 

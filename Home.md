@@ -1,5 +1,10 @@
 # Installation:
 
+## add site name as alias for localhost
+in /etc/hosts:
+127.0.0.1 localhost oceania.digital
+
+
 ## install packages
 apt-get install apache2 tomcat7 git
 

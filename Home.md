@@ -6,7 +6,7 @@ in /etc/hosts:
 
 
 ## install necessary packages
-apt-get install unzip curl apache2 openjdk-8-jdk-headless tomcat7 git ant
+apt-get install unzip curl apache2 openjdk-8-jdk-headless tomcat7 sudo tomcat7-admin git ant
 
 edit /etc/default/tomcat7 to set -XmX to 2G
 

@@ -6,7 +6,7 @@ in /etc/hosts:
 
 
 ## install necessary packages
-apt-get install unzip curl apache2 tomcat7 git
+apt-get install unzip curl apache2 tomcat7 git ant
 
 edit /etc/default/tomcat7 to set -XmX to 2G
 

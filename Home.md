@@ -8,6 +8,9 @@ in /etc/hosts:
 ## install necessary packages
 apt-get install unzip curl apache2 tomcat7 git
 
+edit /etc/default/tomcat7 to set -XmX to 2G
+
+
 ## install Fuseki SPARQL store
 
 mkdir -p /etc/fuseki/configuration

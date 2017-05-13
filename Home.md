@@ -49,6 +49,8 @@ nano /etc/apache2/sites-available/000-default.conf
 service apache2 restart
 
 ## TODO
+
+* install [Amazon Storage Gateway](http://docs.aws.amazon.com/storagegateway/latest/userguide/GettingStarted.html)
 * configure front end cache
 * configure authentication
 

@@ -51,6 +51,11 @@ service apache2 restart
 ## TODO
 
 * install [Amazon Storage Gateway](http://docs.aws.amazon.com/storagegateway/latest/userguide/GettingStarted.html)
+ * storage gateway available in Sydney
+ * File Gateway cache storage minimum = 150GB: http://docs.aws.amazon.com/storagegateway/latest/userguide/Requirements.html#requirements-hardware-storage
+ * added 150GB "Cold HDD" EBS volume
+ * added firewall settings
+ * http://docs.aws.amazon.com/storagegateway/latest/userguide/ManagingLocalStorage-common.html
 * configure front end cache
 * configure authentication
 
